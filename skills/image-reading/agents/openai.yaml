@@ -1,0 +1,6 @@
+interface:
+  display_name: "Image Reading"
+  short_description: "Read images directly, then verify critical details"
+  default_prompt: "Use $image-reading to extract and verify the math problem in this image."
+policy:
+  allow_implicit_invocation: true
